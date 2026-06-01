@@ -1,6 +1,5 @@
 import ContactSection from '@/components/ContactSection'
 import Hero from '@/components/Hero'
-import Portfolio from '@/components/Portfolio'
 import Services from '@/components/Services'
 import StatsBar from '@/components/StatsBar'
 import Testimonial from '@/components/Testimonial'
@@ -11,7 +10,6 @@ export default function Home() {
     <>
       <Hero />
       <Services />
-      <Portfolio />
       <WhyChooseUs />
       <StatsBar />
       <Testimonial />

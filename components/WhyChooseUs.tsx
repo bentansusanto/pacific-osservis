@@ -38,7 +38,7 @@ export default function WhyChooseUs() {
             {/* Main Background Image */}
             <div className="absolute top-0 right-0 w-[85%] h-[80%] rounded-3xl overflow-hidden shadow-2xl">
               <Image
-                src="https://images.unsplash.com/photo-1635436662993-4a11beae5e80?auto=format&fit=crop&q=80&w=1200"
+                src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=1200"
                 alt="Garage Facility"
                 fill
                 className="object-cover"
@@ -57,23 +57,23 @@ export default function WhyChooseUs() {
             </div>
 
             {/* Accent Dot Pattern (Decorative) */}
-            <div className="absolute -top-8 -left-8 w-32 h-32 bg-[radial-gradient(#E66D25_2px,transparent_2px)] [background-size:16px_16px] opacity-20 -z-10" />
+            <div className="absolute -top-8 -left-8 w-32 h-32 bg-[radial-gradient(#F59E0B_2px,transparent_2px)] [background-size:16px_16px] opacity-20 -z-10" />
           </div>
 
           {/* Right Column: Features Content */}
           <div className="order-1 lg:order-2">
             <div className="mb-12">
-              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded bg-blue-50 mb-6">
+              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded bg-gray-200/50 mb-6">
                 <span className="text-[11px] font-bold text-secondary uppercase tracking-widest flex items-center gap-2">
                   <span className="w-1.5 h-1.5 rounded-full bg-primary" />
-                  Why Choose Osservis
+                  About Osservis
                 </span>
               </div>
-              <h2 className="text-4xl md:text-5xl font-extrabold tracking-tight text-secondary leading-tight">
+              <h2 className="text-fluid-h2 font-heading font-extrabold tracking-tight text-secondary leading-tight">
                 Excellence in <span className="text-secondary/50">Every Repair</span>
               </h2>
-              <p className="mt-6 text-lg text-muted-foreground leading-relaxed">
-                We don't just fix vehicles; we restore reliability and peace of mind. Discover the
+              <p className="mt-6 text-fluid-body text-muted-foreground leading-relaxed">
+                We don&apos;t just fix vehicles; we restore reliability and peace of mind. Discover the
                 difference of partnering with dedicated automotive industry professionals.
               </p>
             </div>
@@ -82,11 +82,11 @@ export default function WhyChooseUs() {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-10">
               {features.map((feature, index) => (
                 <div key={index} className="flex flex-col">
-                  <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center mb-5 border border-primary/20">
+                  <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-5 border border-primary/20 shadow-sm">
                     <feature.icon className="w-6 h-6 text-primary" strokeWidth={1.5} />
                   </div>
-                  <h3 className="text-xl font-bold text-secondary mb-3">{feature.title}</h3>
-                  <p className="text-muted-foreground leading-relaxed text-sm">
+                  <h3 className="text-lg md:text-xl font-heading font-bold text-secondary mb-3">{feature.title}</h3>
+                  <p className="text-fluid-body text-muted-foreground leading-relaxed">
                     {feature.description}
                   </p>
                 </div>

@@ -4,15 +4,15 @@ export default function ContactSection() {
   return (
     <section id="contact" className="py-24 lg:py-32 bg-gray-50 relative overflow-hidden">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl">
-        <div className="bg-white rounded-[2.5rem] shadow-2xl overflow-hidden flex flex-col lg:flex-row border border-gray-100 relative z-10">
+        <div className="bg-white rounded-[2.5rem] shadow-md overflow-hidden flex flex-col lg:flex-row border border-gray-100 relative z-10">
           {/* Left Side - Contact Info (Dark Theme) */}
           <div className="lg:w-2/5 bg-secondary text-white p-10 lg:p-16 relative overflow-hidden flex flex-col justify-between">
             {/* Background Pattern */}
-            <div className="absolute top-0 right-0 -mr-16 -mt-16 w-64 h-64 bg-primary/20 rounded-full blur-3xl pointer-events-none" />
-            <div className="absolute bottom-0 left-0 -ml-16 -mb-16 w-64 h-64 bg-primary/10 rounded-full blur-3xl pointer-events-none" />
+            <div className="absolute top-0 right-0 -mr-16 -mt-16 w-64 h-64 bg-primary/20 rounded-full blur-2xl pointer-events-none transform-gpu" />
+            <div className="absolute bottom-0 left-0 -ml-16 -mb-16 w-64 h-64 bg-primary/10 rounded-full blur-2xl pointer-events-none transform-gpu" />
 
             <div className="relative z-10 mb-12">
-              <h3 className="text-3xl font-extrabold mb-4">Get in Touch</h3>
+              <h3 className="text-3xl font-heading font-extrabold mb-4">Get in Touch</h3>
               <p className="text-white/70 leading-relaxed text-sm lg:text-base">
                 Ready to schedule a service or need a repair estimate? Our expert technicians are
                 standing by to assist you.
@@ -28,7 +28,7 @@ export default function ContactSection() {
                   <h4 className="text-xs font-bold text-white/50 uppercase tracking-wider mb-1">
                     Call Us 24/7
                   </h4>
-                  <p className="text-lg font-semibold">+62 812 3456 7890</p>
+                  <p className="text-base md:text-lg font-semibold">+62 812 3456 7890</p>
                 </div>
               </div>
 
@@ -40,7 +40,7 @@ export default function ContactSection() {
                   <h4 className="text-xs font-bold text-white/50 uppercase tracking-wider mb-1">
                     Email Support
                   </h4>
-                  <p className="text-lg font-semibold">service@osservis.com</p>
+                  <p className="text-base md:text-lg font-semibold">service@osservis.com</p>
                 </div>
               </div>
 
@@ -83,9 +83,9 @@ export default function ContactSection() {
 
           {/* Right Side - Contact Form (Light Theme) */}
           <div className="lg:w-3/5 p-10 lg:p-16 bg-white">
-            <h3 className="text-3xl font-extrabold text-secondary mb-2">Book a Service</h3>
+            <h3 className="text-3xl font-heading font-extrabold text-secondary mb-2">Book a Service</h3>
             <p className="text-muted-foreground mb-8 text-sm">
-              Fill out the form below and we'll confirm your appointment shortly.
+              Fill out the form below and we&apos;ll confirm your appointment shortly.
             </p>
 
             <form className="space-y-6">
@@ -176,7 +176,7 @@ export default function ContactSection() {
 
               <button
                 type="button"
-                className="group flex items-center justify-center w-full px-8 py-4 text-sm font-bold tracking-wide text-white uppercase transition-all bg-primary hover:bg-primary/90 mt-4 rounded-lg"
+                className="group flex items-center justify-center w-full px-8 py-4 text-sm font-bold tracking-wide text-white uppercase transition-all duration-300 bg-primary hover:bg-primary/90 mt-4 rounded-xl hover:shadow-lg hover:-translate-y-0.5"
               >
                 Submit Request
                 <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />

@@ -8,7 +8,7 @@ interface PageHeaderProps {
 
 export default function PageHeader({ title, breadcrumbs }: PageHeaderProps) {
   return (
-    <section className="bg-secondary text-white py-20 lg:py-28 relative overflow-hidden mt-16 md:mt-20">
+    <section className="bg-secondary text-white py-20 lg:py-28 relative overflow-hidden">
       {/* Background Overlay */}
       <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&q=80&w=2000')] bg-cover bg-center opacity-10 mix-blend-overlay pointer-events-none" />
 

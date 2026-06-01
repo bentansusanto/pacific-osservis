@@ -35,7 +35,7 @@ export default function StatsBar() {
               className={`p-8 lg:p-12 text-center group hover:bg-white/5 transition-colors duration-500 animate-in fade-in slide-in-from-bottom-8`}
               style={{ animationDelay: `${stat.delay}ms`, animationFillMode: 'both' }}
             >
-              <div className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white tracking-tight mb-2 group-hover:scale-110 transition-transform duration-500">
+              <div className="text-4xl md:text-5xl lg:text-6xl font-heading font-extrabold text-white tracking-tight mb-2 group-hover:scale-110 transition-transform duration-500">
                 {stat.value}
               </div>
               <div className="text-sm md:text-base font-bold text-white/80 uppercase tracking-widest">

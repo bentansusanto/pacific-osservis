@@ -30,8 +30,8 @@ export default function Testimonial() {
       id="testimonials"
       className="py-24 lg:py-32 bg-secondary text-white relative flex flex-col items-center"
     >
-      {/* Background Video/Image Overlay via CSS/Tailwind (using a dark tint for now to match the deep navy theme) */}
-      <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&q=80&w=2000')] bg-cover bg-center opacity-10 mix-blend-overlay pointer-events-none" />
+      {/* Background Video/Image Overlay via CSS/Tailwind (optimized for performance) */}
+      <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&q=80&w=2000')] bg-cover bg-center opacity-5 pointer-events-none transform-gpu" />
 
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
         {/* Header */}
@@ -42,7 +42,7 @@ export default function Testimonial() {
               Client Reviews
             </span>
           </div>
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-tight">
+          <h2 className="text-fluid-h2 font-heading font-extrabold tracking-tight text-white leading-tight">
             Trusted by <span className="text-primary">Drivers</span> <br />& Fleet Owners
           </h2>
         </div>
@@ -52,9 +52,9 @@ export default function Testimonial() {
           {testimonials.map((testimonial, index) => (
             <div
               key={index}
-              className="bg-white/5 backdrop-blur-md p-8 lg:p-10 rounded-2xl border border-white/10 relative group hover:-translate-y-2 transition-transform duration-300"
+              className="bg-white/5 backdrop-blur-md p-8 lg:p-10 rounded-3xl border border-white/10 relative group hover:-translate-y-2 hover:bg-white/10 transition-all duration-300 shadow-lg"
             >
-              <Quote className="absolute top-6 right-6 w-12 h-12 text-white/10 group-hover:text-primary/20 transition-colors" />
+              <Quote className="absolute top-6 right-6 w-12 h-12 text-white/10 group-hover:text-primary/40 transition-colors duration-300" />
 
               <div className="flex gap-1 mb-6">
                 {[...Array(testimonial.rating)].map((_, i) => (
@@ -62,12 +62,12 @@ export default function Testimonial() {
                 ))}
               </div>
 
-              <p className="text-lg text-white/90 leading-relaxed mb-8 relative z-10">
-                "{testimonial.content}"
+              <p className="text-fluid-body text-white/90 leading-relaxed mb-8 relative z-10">
+                &quot;{testimonial.content}&quot;
               </p>
 
               <div>
-                <div className="text-white font-bold text-lg">{testimonial.author}</div>
+                <div className="text-white font-heading font-bold text-base md:text-lg">{testimonial.author}</div>
                 <div className="text-primary text-sm font-bold tracking-wider uppercase mt-1">
                   {testimonial.role}
                 </div>

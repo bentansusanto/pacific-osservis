@@ -57,15 +57,14 @@ export default function Footer() {
 
           {/* Quick Links */}
           <div className="lg:pl-8">
-            <h3 className="text-lg font-bold text-white mb-6 uppercase tracking-wider relative inline-block">
+            <h3 className="text-base md:text-lg font-bold text-white mb-6 uppercase tracking-wider relative inline-block">
               Quick Links
               <span className="absolute -bottom-2 left-0 w-1/2 h-0.5 bg-primary"></span>
             </h3>
             <ul role="list" className="space-y-3 relative">
               {[
-                { name: 'About Our Shop', href: '#' },
+                { name: 'About Us', href: '/about-us' },
                 { name: 'Our Services', href: '/services' },
-                { name: 'Our Garage', href: '/our-garage' },
                 { name: 'Client Reviews', href: '/#testimonials' },
                 { name: 'Contact Us', href: '/contact' },
               ].map(link => (
@@ -84,17 +83,18 @@ export default function Footer() {
 
           {/* Our Services */}
           <div>
-            <h3 className="text-lg font-bold text-white mb-6 uppercase tracking-wider relative inline-block">
+            <h3 className="text-base md:text-lg font-bold text-white mb-6 uppercase tracking-wider relative inline-block">
               Our Services
               <span className="absolute -bottom-2 left-0 w-1/2 h-0.5 bg-primary"></span>
             </h3>
             <ul role="list" className="space-y-3">
               {[
-                { name: 'Engine Diagnostics', icon: Settings },
-                { name: 'Bus Fleet Maintenance', icon: Wrench },
-                { name: 'AC & Electrical', icon: CheckCircle2 },
-                { name: 'Brake & Suspension', icon: CheckCircle2 },
-                { name: 'General Servicing', icon: CheckCircle2 },
+                { name: 'Engine Diagnostics & Repair', icon: Settings },
+                { name: 'Oil Change & Lubrication', icon: CheckCircle2 },
+                { name: 'Bus & Fleet Maintenance', icon: Wrench },
+                { name: 'AC & Electrical Systems', icon: CheckCircle2 },
+                { name: 'Brake & Suspension Service', icon: CheckCircle2 },
+                { name: 'Preventive Maintenance', icon: CheckCircle2 },
               ].map(service => (
                 <li key={service.name}>
                   <Link
@@ -111,7 +111,7 @@ export default function Footer() {
 
           {/* Contact Info */}
           <div>
-            <h3 className="text-lg font-bold text-white mb-6 uppercase tracking-wider relative inline-block">
+            <h3 className="text-base md:text-lg font-bold text-white mb-6 uppercase tracking-wider relative inline-block">
               Get in Touch
               <span className="absolute -bottom-2 left-0 w-1/2 h-0.5 bg-primary"></span>
             </h3>
@@ -122,7 +122,7 @@ export default function Footer() {
                 </div>
                 <div className="flex flex-col">
                   <span className="text-xs text-secondary-foreground/50 uppercase tracking-wider font-bold mb-1">
-                    Our Garage
+                    Our Workshop
                   </span>
                   <span className="text-sm text-white leading-relaxed">
                     123 Mechanic Avenue, Auto District, Jakarta 12345

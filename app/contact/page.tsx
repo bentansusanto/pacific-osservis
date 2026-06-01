@@ -9,11 +9,11 @@ export const metadata: Metadata = {
 
 export default function ContactPage() {
   return (
-    <>
+    <div className="flex flex-col flex-grow bg-gray-50">
       <PageHeader title="Contact Us" breadcrumbs={[{ label: 'Contact', href: '/contact' }]} />
-      <div className="pt-10">
+      <div className="flex-grow">
         <ContactSection />
       </div>
-    </>
+    </div>
   )
 }
